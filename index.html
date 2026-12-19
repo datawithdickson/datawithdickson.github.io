@@ -34,7 +34,7 @@
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
 
   <!-- Tailwind CSS (CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -42,7 +42,7 @@
     tailwind.config = {
       theme: {
         extend: {
-          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
+          fontFamily: { sans: ['Poppins', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
           colors: { ink: '#0B0A10', panel: '#111827', brand: '#3D195B', cyanx: '#C4B5FD', violetx: '#8B5CF6' },
           keyframes: {
             float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } },
@@ -58,7 +58,9 @@
   <style>
     /* ---------- Base ---------- */
     html { scroll-padding-top: 80px; }
-    body { background: #0B0A10; color: #e5e7eb; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    body { background: #0B0A10; color: #F8FAFC; -webkit-font-smoothing: antialiased; overflow-x: hidden; font-family: Poppins, system-ui, sans-serif; }
+    .text-gray-300 { color: #E2E8F0 !important; }
+    .text-gray-400 { color: #CBD5E1 !important; }
     ::selection { background: rgba(99,102,241,.45); color: #fff; }
     ::-webkit-scrollbar { width: 10px; }
     ::-webkit-scrollbar-track { background: #0B0A10; }
