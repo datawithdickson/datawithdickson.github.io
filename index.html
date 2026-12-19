@@ -15,7 +15,7 @@
   <meta property="og:title" content="Dickson Maketa | Data Analyst Portfolio" />
   <meta property="og:description" content="Data analytics projects in PostgreSQL, Python, Excel and Power BI." />
   <meta property="og:url" content="https://datawithdickson.github.io/" />
-  <meta name="theme-color" content="#0B0F19" />
+  <meta name="theme-color" content="#0B0A10" />
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -43,7 +43,7 @@
       theme: {
         extend: {
           fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'], mono: ['JetBrains Mono', 'monospace'] },
-          colors: { ink: '#0B0F19', panel: '#111827', brand: '#6366f1', cyanx: '#22d3ee', violetx: '#a855f7' },
+          colors: { ink: '#0B0A10', panel: '#111827', brand: '#3D195B', cyanx: '#C4B5FD', violetx: '#8B5CF6' },
           keyframes: {
             float: { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-14px)' } },
             blink: { '0%,50%': { opacity: 1 }, '51%,100%': { opacity: 0 } },
@@ -58,20 +58,20 @@
   <style>
     /* ---------- Base ---------- */
     html { scroll-padding-top: 80px; }
-    body { background: #0B0F19; color: #e5e7eb; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    body { background: #0B0A10; color: #e5e7eb; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
     ::selection { background: rgba(99,102,241,.45); color: #fff; }
     ::-webkit-scrollbar { width: 10px; }
-    ::-webkit-scrollbar-track { background: #0B0F19; }
+    ::-webkit-scrollbar-track { background: #0B0A10; }
     ::-webkit-scrollbar-thumb { background: #1f2937; border-radius: 8px; }
     ::-webkit-scrollbar-thumb:hover { background: #374151; }
 
     /* ---------- Reusable pieces ---------- */
-    .grad-text { background: linear-gradient(120deg, #818cf8 0%, #a855f7 45%, #22d3ee 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .grad-text { background: linear-gradient(120deg, #A78BFA 0%, #8B5CF6 45%, #C4B5FD 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
     .glass { background: rgba(255,255,255,.035); border: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); }
     .glass-hover { transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .35s, box-shadow .35s, background .35s; }
     .glass-hover:hover { transform: translateY(-6px); border-color: rgba(129,140,248,.45); background: rgba(255,255,255,.055); box-shadow: 0 20px 50px -20px rgba(99,102,241,.55), 0 0 0 1px rgba(99,102,241,.12); }
 
-    .btn-primary { position: relative; overflow: hidden; background: linear-gradient(120deg, #6366f1, #8b5cf6 55%, #22d3ee); box-shadow: 0 10px 30px -10px rgba(99,102,241,.8); transition: transform .25s, box-shadow .25s; }
+    .btn-primary { position: relative; overflow: hidden; background: linear-gradient(120deg, #3D195B, #6D28D9 55%, #C4B5FD); box-shadow: 0 10px 30px -10px rgba(99,102,241,.8); transition: transform .25s, box-shadow .25s; }
     .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 16px 40px -10px rgba(139,92,246,.9); }
     .btn-primary:active { transform: translateY(0) scale(.98); }
     .btn-primary::after { content: ""; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 30%, rgba(255,255,255,.35) 50%, transparent 70%); transform: translateX(-120%); transition: transform .7s; }
@@ -99,7 +99,7 @@
 
     /* Nav active link */
     .nav-link { position: relative; color: #9ca3af; transition: color .25s; }
-    .nav-link::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: linear-gradient(90deg, #6366f1, #22d3ee); transition: width .3s; }
+    .nav-link::after { content: ""; position: absolute; left: 0; bottom: -6px; height: 2px; width: 0; background: linear-gradient(90deg, #3D195B, #C4B5FD); transition: width .3s; }
     .nav-link:hover, .nav-link.active { color: #fff; }
     .nav-link:hover::after, .nav-link.active::after { width: 100%; }
 
@@ -109,7 +109,7 @@
     /* Page loader */
     #loader { transition: opacity .6s, visibility .6s; }
     #loader.hide { opacity: 0; visibility: hidden; }
-    .ring { width: 56px; height: 56px; border-radius: 9999px; border: 3px solid rgba(255,255,255,.08); border-top-color: #818cf8; border-right-color: #22d3ee; animation: spin 1s linear infinite; }
+    .ring { width: 56px; height: 56px; border-radius: 9999px; border: 3px solid rgba(255,255,255,.08); border-top-color: #A78BFA; border-right-color: #C4B5FD; animation: spin 1s linear infinite; }
     @keyframes spin { to { transform: rotate(360deg); } }
 
     /* Project card image zoom */
@@ -237,7 +237,7 @@
               <div class="rounded-xl bg-white/5 p-3">
                 <p class="text-[10px] uppercase tracking-wider text-gray-500">Sample metric</p>
                 <p class="mt-1 text-xl font-bold">+24.8%</p>
-                <svg viewBox="0 0 100 30" class="mt-1 h-8 w-full"><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs><polyline fill="none" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="0,24 15,20 30,22 45,13 60,16 75,7 100,3"/></svg>
+                <svg viewBox="0 0 100 30" class="mt-1 h-8 w-full"><defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#3D195B"/><stop offset="1" stop-color="#C4B5FD"/></linearGradient></defs><polyline fill="none" stroke="url(#g1)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="0,24 15,20 30,22 45,13 60,16 75,7 100,3"/></svg>
               </div>
               <div class="rounded-xl bg-white/5 p-3">
                 <p class="text-[10px] uppercase tracking-wider text-gray-500">By segment</p>
